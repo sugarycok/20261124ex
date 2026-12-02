@@ -26,5 +26,10 @@ public class For_pjt08 {
 		
 		double mbi = weight/(tall*tall);
 		
+		if(mbi < 18.5) {
+			System.out.println("저체중");
+		}else if(mbi >= 18.5 && mbi < 22.9) {
+		System.out.println("정상");
+		}
 	}
 }

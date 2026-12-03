@@ -22,6 +22,20 @@ public class pjt9 {
 		//결과 구하기
 		double result = height - low;
 		
+		if (result < 18.5) {
+			System.out.println("저체중");
+		}else if (18.5 >= result || result < 22.9) {
+			System.out.println("정상");
+		}else if (22.9 >= result || result < 29.9) {
+			System.out.println("비만1단계");
+		}else if (29.9 >= result || result < 34.9) {
+			System.out.println("비만2단계");
+		} else {
+			System.out.println("비만3단계");
+		}
+
+
+		
 	}
 
 }
